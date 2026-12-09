@@ -164,8 +164,3 @@ The following image shows the Excel dashboard created for this project.
 - Some conclusions about agent demographics and training are documented project findings and are not independently reproducible from the anonymized workbook alone.
 - The source contains spelling variants such as `Mayor`, `Unclasified`, and `Unassiged`. The analysis documentation describes standardizing these labels; the public copy preserves the source category values so the cleaning step remains visible.
 
-## Author
-
-**Paritosh Raj**  
-B.Tech – Artificial Intelligence and Data Science  
-Rajasthan Technical University, Kota
